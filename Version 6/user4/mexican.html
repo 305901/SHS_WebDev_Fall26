@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexican | Shakopee Food</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mexican Food</h1>
+        <p>tacos and restaurants around town</p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ShakopeeFood</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="burgers.html">Burgers</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="mexican.html">Mexican</a></li>
+                    <li class="nav-item"><a class="nav-link" href="breakfast.html">Breakfast</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Suggest</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-3">
+        <section class="my-box">
+            <h2>Click to see info</h2>
+            <div class="accordion mt-2" id="tacoList">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m1">
+                            Bravis
+                        </button>
+                    </h2>
+                    <div id="m1" class="accordion-collapse collapse show" data-bs-parent="#tacoList">
+                        <div class="accordion-body">105 Lewis St S in downtown. Really good tacos.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m2">
+                            Don Ramon
+                        </button>
+                    </h2>
+                    <div id="m2" class="accordion-collapse collapse" data-bs-parent="#tacoList">
+                        <div class="accordion-body">1561 1st Ave E. Classic sit down place, good chips and salsa.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m3">
+                            El Toro
+                        </button>
+                    </h2>
+                    <div id="m3" class="accordion-collapse collapse" data-bs-parent="#tacoList">
+                        <div class="accordion-body">1120 1st Ave E. Pretty fast service and close to everything.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

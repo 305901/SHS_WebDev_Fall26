@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dcdcdc;
+    color: #000000;
+    margin: 0;
+}
+
+header {
+    background-color: #b0c4de;
+    padding: 15px;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+
+.my-box {
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #333;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.food-card {
+    background-color: white;
+    border: 1px solid #666;
+    padding: 12px;
+}
+
+.food-card:hover {
+    background-color: #f0f8ff;
+}
+
+footer {
+    background-color: #b0c4de;
+    border-top: 2px solid black;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 14px;
+}
